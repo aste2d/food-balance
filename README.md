@@ -6,6 +6,8 @@ Food Balance adds effects to vanilla foods and drinks. Food choice determines wh
 
 ![Food Balance food effects](https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg)
 
+Read in other languages: [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
+
 ## Food effects
 
 Eat or drink the item normally to receive its effects. Some foods provide benefits alongside harmful effects.
@@ -40,8 +42,6 @@ The datapack uses item-consumption advancements to run functions that apply food
 Effect definitions are stored in [`data/foodbuffs/function/foodstatus`](https://github.com/aste2d/food-balance/tree/main/data/foodbuffs/function/foodstatus). The table above describes the definitions in this repository. Effects interact with existing status effects under vanilla rules.
 
 </details>
-
-Other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
 
 ## License
 

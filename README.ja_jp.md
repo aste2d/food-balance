@@ -6,6 +6,8 @@ Food Balance は、バニラの食べ物や飲み物に効果を追加します�
 
 ![Food Balance](https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg)
 
+Read in other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md)
+
 ## 食べ物の効果
 
 通常どおり食べると効果が発動します。一部の食べ物は、有益な効果と有害な効果の両方を与えます。
@@ -40,8 +42,6 @@ MOD 版を導入する場合は、選んだファイルのローダーと依存�
 効果の定義は [`data/foodbuffs/function/foodstatus`](https://github.com/aste2d/food-balance/tree/main/data/foodbuffs/function/foodstatus) にあります。上の表はこのリポジトリの定義を説明しています。既存のステータス効果との相互作用はバニラの規則に従います。
 
 </details>
-
-Other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
 
 ## License
 

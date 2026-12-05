@@ -6,6 +6,8 @@ Food Balance 为原版食物与饮品添加效果。玩家吃下或喝下不同�
 
 ![Food Balance](https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg)
 
+Read in other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
+
 ## 食物效果
 
 正常食用即可触发效果。部分食物会同时带来有益与有害效果。
@@ -40,8 +42,6 @@ Food Balance 为原版食物与饮品添加效果。玩家吃下或喝下不同�
 效果定义位于 [`data/foodbuffs/function/foodstatus`](https://github.com/aste2d/food-balance/tree/main/data/foodbuffs/function/foodstatus)。上表描述本仓库中的定义；与已有状态效果的交互遵循原版规则。
 
 </details>
-
-Other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
 
 ## License
 
