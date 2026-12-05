@@ -1,65 +1,57 @@
-<div align="center">
-  <h1>🍽️ Food Balance</h1>
-  <p><b>"Make every bite count."</b></p>
-  <a href="https://modrinth.com/datapack/food-balance">
-    <img src="https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth">
-  </a>
-  <br><br>
-</div>
+# Food Balance
 
-<div align="center">
-  <img src="https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg" alt="Food Balance Banner" width="80%">
-</div>
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/food-balance) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/food-balance)
 
----
+Food Balance adds effects to vanilla foods and drinks. Food choice determines which effects a player receives after eating or drinking.
 
-## Overview
+![Food Balance food effects](https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg)
 
-Spice up your survival experience with **Food Balance** – a *vanilla-friendly datapack* that redefines how food works, perfect for players who want **fresh mechanics** without drifting from the core Minecraft feel.
+## Food effects
 
-🔗 **Synergy:** Compatible with **[Apple Enchant](https://modrinth.com/datapack/apple-enchant)** and **[Mooshroom Energy](https://modrinth.com/datapack/energy)** for expanded food mechanics!
+Eat or drink the item normally to receive its effects. Some foods provide benefits alongside harmful effects.
 
----
+| Food or drink | Added effects |
+| --- | --- |
+| Bread | Health Boost for 10 minutes |
+| Beetroot Soup | Regeneration for 10 minutes |
+| Spider Eye | Night Vision for 10 minutes and Weaving for 3 minutes |
+| Honey Bottle | Haste II for 2 minutes |
+| Rotten Flesh | Strength III and Speed III, together with Hunger, Wither and a brief Regeneration effect |
+| Rabbit Stew | Jump Boost that steps down through lower levels, plus temporary Health Boost |
 
-## Features
+Health Boost increases maximum health; it does not immediately fill the added hearts. Food effects give players reasons to carry different foods for different tasks, such as honey for mining or spider eyes for visibility in dark areas.
 
-### Vanilla-Friendly
-- Seamless integration into your world.
-- No major gameplay changes.
-- Only needs a **server-side install** for multiplayer!
+<details>
+<summary>Installation and compatibility</summary>
 
-### Unique Food Effects
-- Every food has a purpose.
-- No two items share the same effect.
-- All foods are balanced — **no absolute best food**.
+Download the file tagged for your Minecraft version from [Modrinth](https://modrinth.com/datapack/food-balance/versions).
 
-### Buffed Forgotten Foods
-- Useless items are no more!
-- Formerly ignored foods now have **meaningful, fun mechanics**.
+For the datapack edition, place the downloaded pack in the world's `datapacks` folder, then reload the world or run `/reload`. In multiplayer, install it on the server. Players do not need a client-side installation.
 
----
+Check the selected release's loader and dependencies before installing a mod package. Recipes and effect values may differ between releases.
 
-## Examples
+</details>
 
-- **Farming meals** grant **extra hearts** for half a Minecraft day.
-- **Spider eyes** offer **Night Vision** and **Weaving**.
-- **Rotten flesh** turns you **half-undead** — spooky!
-- **Honey bottles** become your best friend in the mines.
-- And finally... **Rabbit Stew** is worth crafting (and it’s HUGE)!
+<details>
+<summary>Technical details</summary>
 
----
+The datapack uses item-consumption advancements to run functions that apply food effects. Each trigger is revoked after use so it can activate again on the next consumption.
 
-## 📜 License
+Effect definitions are stored in [`data/foodbuffs/function/foodstatus`](https://github.com/aste2d/food-balance/tree/main/data/foodbuffs/function/foodstatus). The table above describes the definitions in this repository. Effects interact with existing status effects under vanilla rules.
+
+</details>
+
+## License
 
 **All Rights Reserved**
 
 ✅ **You are free to:**
-- Add this datapack to your modpacks (provided you use the **Modrinth download link**).
-- Share the official Modrinth page with others.
+
+- Add this datapack to your modpacks (provided with the **[Modrinth download link](https://modrinth.com/datapack/food-balance)**).
+- Share the official [Modrinth page](https://modrinth.com/datapack/food-balance) with others.
 - Modify the code strictly for **personal use**.
 
 ❌ **Without explicit permission, you CANNOT:**
+
 - Reupload this datapack or its files anywhere else.
 - Use the code, assets, or mechanics in other public projects.
-
-Enjoy this project? [Buy me a coffee](https://afdian.com/a/aste2d/plan) to support its maintenance.
