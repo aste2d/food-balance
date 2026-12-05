@@ -41,6 +41,8 @@ Effect definitions are stored in [`data/foodbuffs/function/foodstatus`](https://
 
 </details>
 
+Other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [简体中文](https://github.com/aste2d/food-balance/blob/main/README.zh_cn.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
+
 ## License
 
 **All Rights Reserved**
