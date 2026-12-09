@@ -1,10 +1,10 @@
 # Food Balance
 
-[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/food-balance) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/food-balance)
-
-Food Balance 为原版食物与饮品添加效果。玩家吃下或喝下不同物品，会获得不同的状态效果。
+[![Download on Modrinth](https://img.shields.io/badge/Download_on-Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/food-balance) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EDyrpjbCv4) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/food-balance) [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/aste2d)
 
 ![Food Balance](https://cdn.modrinth.com/data/cached_images/bb4c087364c90e6d9e0474d38d054b3c5e066e71.jpeg)
+
+Food Balance 为原版食物与饮品添加效果。玩家吃下或喝下不同物品，会获得不同的状态效果。
 
 Read in other languages: [English](https://github.com/aste2d/food-balance/blob/main/README.md) · [繁體中文](https://github.com/aste2d/food-balance/blob/main/README.zh_tw.md) · [日本語](https://github.com/aste2d/food-balance/blob/main/README.ja_jp.md)
 
