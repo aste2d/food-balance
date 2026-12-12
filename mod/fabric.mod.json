@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_food_balance",
+  "version": "1.3+26.4",
+  "name": "Food Balance",
+  "description": "Everyone deserves their favorite foods.",
+  "authors": [
+    "aste"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/datapack/food-balance"
+  },
+  "license": "LicenseRef-All-Rights-Reserved",
+  "environment": "*",
+  "depends": {
+    "minecraft": "26.4",
+    "fabric-resource-loader-v1": "*"
+  }
+}

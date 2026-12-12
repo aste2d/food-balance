@@ -1,0 +1,1 @@
+{"criteria":{"requirement":{"trigger":"minecraft:consume_item","conditions":{"item":{"items":["minecraft:poisonous_potato"]}}}},"rewards":{"function":"foodbuffs:foodstatus/poisonous_potato"}}
